@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+            margin: 0px;
+            font-family: sans-serif;
+        }
+
+        nav {
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+        }
+
+        .role {
+            display: flex;
+            align-items: center;
+            line-height: 0.4;
+
+        }
+
+        .role img {
+            width: 60px;
+            height: 60px;
+            margin-right: 50px;
+        }
+
+        .nav-links {
+            width: 45%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+        }
+        
+        .about-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 4% 30px;
+            background-color: rgba(0, 0, 0, 0.892);
+            color: white;
+        }
+
+        .about {
+            line-height: 0.6;
+        }
+
+        .about-title {
+            font-size: 3rem;
+        }
+
+        .about-description {
+            font-size: 3rem;
+        }
+
+        .about-hobby {
+            font-size: 1.25rem;
+            color: gray;
+            margin-bottom: 10%;
+        }
+
+        .project-link,
+        .download-cv-link {
+            background-color: green;
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            padding: 15px;
+
+        }
+
+        .download-cv-link {
+            background-color: inherit !important;
+            border: 1px solid white;
+            margin-left: 10px;
+        }
+
+ 
+
+        .projects-container {
+            background-color: rgba(0, 0, 0, 0.892);
+            color: white;
+            padding: 20px;
+        }
+
+        .projects-container h1 {
+            text-align: center;
+        }
+
+        .cards-group {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .card {
+            width: 30%;
+            border: 1px solid rgba(245, 245, 245, 0.414);
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .card p {
+            color: rgba(190, 187, 187, 0.488);
+        }
+
+        .card button {
+            background-color: inherit;
+            padding: 15px;
+            width: 40%;
+            font-size: 1.2rem;
+            border: 1px solid white;
+            border-radius: 5px;
+        }
+
+        .card button a {
+            text-decoration: none;
+            color: green;
+            font-size: 1.2rem;
+        }
+
+        .services {
+            width: 100;
+            background-color: #1a1a1a;
+            padding: 40px 0;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .services h1 {
+            color: white;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .service-box {
+            width: 180px;
+            background-color: #222;
+            border: 1px solid #333;
+            padding: 20px 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .service-box i {
+            color: #39ff14;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .service-box h2 {
+            color: white;
+            font-size: 20px;
+            margin: 10px 0;
+        }
+
+        .service-box p {
+            color: #bdbdbd;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .education-container {
+            background-color: rgba(0, 0, 0, 0.938);
+            color: white;
+            padding: 20px 5%;
+            text-align: center;
+        }
+
+        .education-container table {
+            width: 100%;
+        }
+
+        .table-header {
+            background-color: rgb(22, 139, 22);
+        }
+
+        .education-container table,
+        .education-container th,
+        .education-container tr,
+        .education-container td {
+            border: 1px solid white;
+            border-collapse: collapse;
+            padding: 20px;
+        }
+
+        .achievement-contact-container {
+            background-color: rgba(14, 9, 9, 0.948);
+            padding: 20px 5%;
+            color: rgba(246, 242, 242, 0.959);
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .achievement-container {
+            width: 50%;
+            line-height: 2;
+        }
+
+
+        .achievement-contact-container i {
+            color: green;
+            margin-right: 10px;
+        }
+
+        .achievement-container ul,
+        .achievement-container h1 {
+            margin: 0px;
+        }
+
+        .achievement-container ul {
+            padding-left: 0%;
+            margin-top: 10px;
+        }
+
+        .achievement-container li,
+        .contact-container p {
+            font-size: 1rem;
+        }
+
+        ul {
+            list-style-type: none;
+
+
+        }
+
+        .about-container {
+            line-height: 1.5;
+        }
+
+        .achievement-contact-container h1 {
+            font-size: 2rem;
+            line-height: 1.5;
+
+        }
+
+        .achievement-container h1,
+        .contact-container h1 {
+            margin: 0;
+            margin-bottom: 10px;
+        }
+
+        .contact-container a {
+            text-decoration: none;
+        }
+
+        .declaration-container {
+            background-color: black;
+            color: rgb(233, 228, 228);
+            padding: 20px 5%;
+            line-height: 2;
+        }
+        .content-block {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid rgba(184, 179, 179, 0.696);
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .name-line {
+            position: relative;
+            text-align: center;
+        }
+        .name-line::after{
+            content: "";
+            position: absolute;
+            left: 2px;
+            top: -10px;
+            width: 50px;
+            height:2px;
+            background-color: green;
+        }
+        @media(max-width:430px){
+            nav{
+                flex-wrap: wrap;
+            }
+            .nav-links{
+                flex-wrap: wrap;
+                justify-content: flex-start;
+            }
+            .about-container{
+                flex-direction: column;
+                line-height: 3;
+            }
+            .about-title{
+                font-size: 2rem;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <nav>
+        <div class="role">
+            <img src="https://yt3.googleusercontent.com/ZrntDK_XbWQ1CNrFqKlF-tWrwbqZe86ky6ioCgcPAeam6gskpO9IdDba6Wcav9jDy6kXuJw79g=s900-c-k-c0x00ffffff-no-rj"
+                alt="logo" width="10%/">
+            <div>
+                <h1>Hema</h1>
+                <p>Software Developer | Student </p>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href=""> About Me</a>
+            <a href="">Achivements</a>
+            <a href="">Education</a>
+            <a href="">Projects</a>
+            <a href="">Contact</a>
+        </div>
+    </nav>
+
+    <div class="about-container">
+        <div class="about">
+            <h1 class="about-title">Hi,I'm <span style="color: green;"> Hema</span></h1>
+            <p class="about-description">I build a simple and clean websites</p>
+            <p class="about-hobby">Hello,this is Hema a Java fullstack trainee with the strong fundamentals <br>
+                <br> core computer science AI,NLP and passionate about bulding web scalable </br> <br> applications and
+                exploring real-time knowledge.
+            </p>
+            <div>
+                <a href="" class="project-link">View Projects <i class="fa-regular fa-eye"></i></a>
+                <a href="" class="download-cv-link">Download CV <i class="fa-solid fa-download"></i> </a>
+            </div>
+        </div>
+        <img src="./Photo.jpg" alt="user-image" width=15% />
+    </div>
+
+    <div class="services">
+
+        <h1>What I Do</h1>
+
+        <div class="service-container">
+
+            <div class="service-box">
+                <i class="fas fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Designing modern and responsive websites with attractive layouts.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-code"></i>
+                <h2>Development</h2>
+                <p>Building fast and responsive websites using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-palette"></i>
+                <h2>UI/UX Design</h2>
+                <p>Creating beautiful and user-friendly interfaces for better experience.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-chart-line"></i>
+                <h2>SEO & Analytics</h2>
+                <p>Improving website ranking and performance through SEO.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-rocket"></i>
+                <h2>Performance</h2>
+                <p>Optimizing websites for speed and smooth user experience.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-headset"></i>
+                <h2>Support</h2>
+                <p>Providing maintenance and technical support whenever needed.</p>
+            </div>
+
+        </div>
+    </div>
+
+    </div>
+
+    <div class="projects-container">
+        <h1> My Projects</h1>
+        <div class="cards-group">
+            <div class="card">
+                <img src="https://theinterngroup.com/hubfs/nick-morrison-FHnnjk1Yj7Y-unsplash.jpg" alt="Project Image">
+                <h2>1.Personal Portfolio Website</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et odio amet placeat libero tota.</p>
+                <button><a href="">View Project</a></button>
+            </div>
+
+            <div class="card">
+                <img src="https://theinterngroup.com/hubfs/nick-morrison-FHnnjk1Yj7Y-unsplash.jpg" alt="Project Image"
+                    alt="Project Image">
+                <h2>2.Banking application</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et odio amet placeat libero tota.</p>
+                <button><a href="">View Project</a></button>
+            </div>
+
+            <div class="card">
+                <img src="https://theinterngroup.com/hubfs/nick-morrison-FHnnjk1Yj7Y-unsplash.jpg"
+                    alt="Project Image">
+                <h2>3.Chatbot application</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et odio amet placeat libero tota.</p>
+                <button><a href="">View Project</a></button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="education-container">
+        <h1>Education</h1>
+        <table border="1px">
+            <tr class="table-header">
+                <th>Qualification</th>
+                <th>Instutution</th>
+                <th>Year</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+                <td>B.Tech</td>
+                <td>AIML</td>
+                <td>2026</td>
+                <td>Bapatla</td>
+
+            </tr>
+            <tr>
+                <td>Inter</td>
+                <td>MPC</td>
+                <td>2022</td>
+                <td>Vijayawada </td>
+            </tr>
+            <tr>
+                <td>SSC</td>
+                <td>General</td>
+                <td>2020</td>
+                <td>Vijayawada</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- <ol> -->
+    <!-- ordered list 1 a A i I  -->
+    <!-- ol type="i">
+          <li> one</li>
+          <li> two</li>
+          <li> three</li>
+          <li> four</li>
+           -->
+    <!-- </ol> -->
+    <div class="achievement-contact-container">
+        <div class="achievement-container">
+            <h1 style="color: white;">Achievements</h1>
+            <ul>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>FullStack Web Developement</li>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>Quantum Computing</li>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>Internet Of Things</li>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>Cloud Computing</li>
+            </ul>
+        </div>
+
+        <div class="contact-container">
+            <h1 style="color: white;">Contacts</h1>
+
+
+            <i class="fa-solid fa-envelope"></i>
+            EMAIL: <a href="mailto:madipudihema@gmail.com" style="color: white;">madipudihema@gmail.com</a>
+            <p>
+                <i class="fa-brands fa-github"></i>
+                GitHub: <a href="https://github.com/hemamadipudi"
+                    style="color: rgb(228, 236, 226);">https://github.com/hemamadipudi</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-globe"></i>
+                Website: <a href="https://www.linkedin.com/in/hema-madipudi-9b005231a"
+                    style="color: rgb(231, 238, 229);">https://www.linkedin.com/in/hema-madipudi-9b005231a</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Location: Vijayawada,Andhra Pradesh
+            </p>
+        </div>
+    </div>
+
+    <footer class="declaration-container">
+        <h1>Declaration</h1>
+        <div class="content-block">
+            <p>I hereby declare that the above information is true and correct
+            to the best of my knowledge and belief.</p>
+        <p class="name-line">M Hema</p>
+        </div>
+    </footer> 
+</body>
+
+</html>
